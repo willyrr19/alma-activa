@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alma-Activa | Centro de Experiencia y Posventa</title>
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-view="home">
+
+<div class="bg-glow bg-glow-a"></div>
+<div class="bg-glow bg-glow-b"></div>
+
+<header class="site-header">
+  <button class="brand" data-nav="home" aria-label="Ir al inicio">
+    <img class="logo" src="assets/img/logo-icon.jpg" alt="Alma-Activa">
+    <span class="brand-text">
+      <span class="brand-name">ALMA<span class="brand-dash">-ACTIVA</span></span>
+      <span class="brand-tag">Inteligencia que transforma tu hogar</span>
+    </span>
+  </button>
+
+  <nav class="main-nav" id="mainNav">
+    <button data-nav="home">Inicio</button>
+    <button data-nav="encuesta">Encuesta</button>
+    <button data-nav="pqrs">PQRS</button>
+    <button data-nav="soporte">Soporte técnico</button>
+    <button data-nav="seguimiento">Seguimiento</button>
+    <button data-nav="ayuda">Centro de ayuda</button>
+    <button data-nav="sugerencias">Sugerencias</button>
+    <button data-nav="referidos">Referidos</button>
+    <button data-nav="admin" class="nav-admin">Panel admin</button>
+  </nav>
+
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">☰</button>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <section id="view-home" class="view">
+    <div class="hero">
+      <span class="eyebrow">Centro de Experiencia y Posventa</span>
+      <h1>¿En qué podemos ayudarte?</h1>
+      <p class="hero-sub">Estamos aquí para acompañarte después de tu compra.</p>
+    </div>
+
+    <div class="card-grid">
+      <button class="option-card" data-nav="encuesta">
+        <span class="option-icon">⭐</span>
+        <span class="option-title">Encuesta de satisfacción</span>
+        <span class="option-desc">Califica la experiencia y el servicio recibido.</span>
+      </button>
+      <button class="option-card" data-nav="pqrs">
+        <span class="option-icon">📮</span>
+        <span class="option-title">PQRS</span>
+        <span class="option-desc">Presenta peticiones, quejas, reclamos o sugerencias.</span>
+      </button>
+      <button class="option-card" data-nav="soporte">
+        <span class="option-icon">🛠️</span>
+        <span class="option-title">Soporte técnico</span>
+        <span class="option-desc">Reporta fallas o problemas con la IA.</span>
+      </button>
+      <button class="option-card" data-nav="seguimiento">
+        <span class="option-icon">📋</span>
+        <span class="option-title">Seguimiento de solicitudes</span>
+        <span class="option-desc">Consulta el estado de un caso.</span>
+      </button>
+      <button class="option-card" data-nav="ayuda">
+        <span class="option-icon">❓</span>
+        <span class="option-title">Centro de ayuda</span>
+        <span class="option-desc">Consulta preguntas frecuentes y tutoriales.</span>
+      </button>
+      <button class="option-card" data-nav="sugerencias">
+        <span class="option-icon">💡</span>
+        <span class="option-title">Sugerencias y mejoras</span>
+        <span class="option-desc">Propón nuevas funciones para la IA.</span>
+      </button>
+      <button class="option-card" data-nav="referidos">
+        <span class="option-icon">🤝</span>
+        <span class="option-title">Referidos</span>
+        <span class="option-desc">¿Te recomendaron Alma-Activa? Déjanos tus datos y te llamamos.</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ENCUESTA -->
+  <section id="view-encuesta" class="view">
+    <div class="view-header">
+      <button class="back-btn" data-nav="home">← Volver</button>
+      <h1>⭐ Encuesta de satisfacción</h1>
+      <p class="view-sub">¿Cómo calificarías tu experiencia con nuestro servicio de posventa?</p>
+    </div>
+
+    <div class="panel">
+      <form id="encuestaForm">
+        <div class="stars" id="starRating" data-value="0">
+          <button type="button" class="star" data-star="1">★</button>
+          <button type="button" class="star" data-star="2">★</button>
+          <button type="button" class="star" data-star="3">★</button>
+          <button type="button" class="star" data-star="4">★</button>
+          <button type="button" class="star" data-star="5">★</button>
+        </div>
+
+        <h3 class="survey-section-title">Funcionamiento técnico</h3>
+
+        <div class="field-group">
+          <label>¿El sistema de IA se conectó correctamente a la red Wi-Fi y a todos los dispositivos del hogar?</label>
+          <div class="pill-radio" data-name="wifiConexion">
+            <button type="button" data-val="Sí">Sí</button>
+            <button type="button" data-val="No">No</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>¿Las rutinas programadas (luces, clima, seguridad) se están ejecutando a la hora correcta?</label>
+          <div class="pill-radio" data-name="rutinasHorario">
+            <button type="button" data-val="Sí">Sí</button>
+            <button type="button" data-val="No">No</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>¿Ha experimentado alguna desconexión o falla técnica desde la instalación?</label>
+          <div class="pill-radio" data-name="desconexionFalla">
+            <button type="button" data-val="Sí">Sí</button>
+            <button type="button" data-val="No">No</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>¿Qué tan satisfecho está con la atención recibida?</label>
+          <div class="pill-radio" data-name="satisfaccion">
+            <button type="button" data-val="Muy satisfecho">Muy satisfecho</button>
+            <button type="button" data-val="Satisfecho">Satisfecho</button>
+            <button type="button" data-val="Neutral">Neutral</button>
+            <button type="button" data-val="Insatisfecho">Insatisfecho</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>¿Su problema fue solucionado?</label>
+          <div class="pill-radio" data-name="solucionado">
+            <button type="button" data-val="Sí">Sí</button>
+            <button type="button" data-val="Parcialmente">Parcialmente</button>
+            <button type="button" data-val="No">No</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>¿Qué tan rápida fue nuestra respuesta?</label>
+          <div class="pill-radio" data-name="rapidez">
+            <button type="button" data-val="Muy rápida">Muy rápida</button>
+            <button type="button" data-val="Rápida">Rápida</button>
+            <button type="button" data-val="Normal">Normal</button>
+            <button type="button" data-val="Lenta">Lenta</button>
+          </div>
+        </div>
+
+        <h3 class="survey-section-title">Instalación y soporte</h3>
+
+        <div class="field-group">
+          <label>¿Recibió una explicación clara sobre cómo usar el sistema durante la instalación?</label>
+          <div class="pill-radio" data-name="explicacionInstalacion">
+            <button type="button" data-val="Sí">Sí</button>
+            <button type="button" data-val="No">No</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>¿Sabe a dónde comunicarse si el sistema llega a fallar?</label>
+          <div class="pill-radio" data-name="sabeContacto">
+            <button type="button" data-val="Sí">Sí</button>
+            <button type="button" data-val="No">No</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>¿Las notificaciones que le envía el sistema a su celular son claras y útiles?</label>
+          <div class="pill-radio" data-name="notificacionesClaras">
+            <button type="button" data-val="Sí">Sí</button>
+            <button type="button" data-val="No">No</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>¿La información proporcionada fue clara?</label>
+          <div class="pill-radio" data-name="claridad">
+            <button type="button" data-val="Sí">Sí</button>
+            <button type="button" data-val="Parcialmente">Parcialmente</button>
+            <button type="button" data-val="No">No</button>
+          </div>
+        </div>
+
+        <h3 class="survey-section-title">Desempeño y valor</h3>
+
+        <div class="field-group">
+          <label>¿El sistema reacciona lo suficientemente rápido cuando le da una orden?</label>
+          <div class="pill-radio" data-name="reaccionRapida">
+            <button type="button" data-val="Sí">Sí</button>
+            <button type="button" data-val="No">No</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>¿El sistema ha activado alguna alarma o rutina por error?</label>
+          <div class="pill-radio" data-name="alarmaError">
+            <button type="button" data-val="Sí">Sí</button>
+            <button type="button" data-val="No">No</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>¿Considera que el sistema de IA valió la pena respecto a lo que pagó?</label>
+          <div class="pill-radio" data-name="valioPena">
+            <button type="button" data-val="Sí">Sí</button>
+            <button type="button" data-val="No">No</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="funcion">¿Qué función de la IA utiliza más?</label>
+          <select id="funcion" name="funcion">
+            <option>Rutinas del hogar</option>
+            <option>Cocina</option>
+            <option>Limpieza</option>
+            <option>Lavado</option>
+            <option>Control de dispositivos</option>
+            <option>Seguridad del hogar</option>
+            <option>Otra</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="mejorar">¿Qué deberíamos mejorar?</label>
+          <textarea id="mejorar" name="mejorar" rows="3" placeholder="Cuéntanos qué podemos mejorar..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <label>¿Recomendarías nuestra IA a un familiar o amigo? (0 — 10)</label>
+          <div class="nps-row" id="npsRow"></div>
+        </div>
+
+        <button type="submit" class="btn-primary">Enviar encuesta</button>
+      </form>
+
+      <div id="encuestaThanks" class="thanks-box hidden">
+        <h3>¡Gracias por tu opinión!</h3>
+        <p>Tu respuesta nos ayuda a mejorar Alma-Activa para ti y para toda la comunidad.</p>
+      </div>
+
+      <div id="referralPrompt" class="referral-box hidden">
+        <h4>¿Conoces a alguien que le encantaría Alma-Activa?</h4>
+        <p class="muted">Comparte esta página con esa persona: podrá dejarnos sus datos y la llamaremos para contarle todo sobre Alma-Activa.</p>
+        <div class="field-group">
+          <label for="referidorNombre">Tu nombre (opcional, para identificar tu referido)</label>
+          <input type="text" id="referidorNombre" placeholder="Ej: María Gómez">
+        </div>
+        <div class="confirm-actions">
+          <button type="button" class="btn-primary" id="btnShareReferido">Compartir enlace</button>
+          <button type="button" class="btn-secondary" id="btnWaShareReferido">Enviar por WhatsApp</button>
+        </div>
+      </div>
+
+      <div class="external-box">
+        <p>También puedes completar nuestra encuesta oficial:</p>
+        <a href="https://surveymars.com/q/mMABbIXxG" target="_blank" rel="noopener noreferrer" class="btn-secondary">Abrir encuesta en SurveyMars ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PQRS -->
+  <section id="view-pqrs" class="view">
+    <div class="view-header">
+      <button class="back-btn" data-nav="home">← Volver</button>
+      <h1>📮 PQRS</h1>
+      <p class="view-sub">Presenta peticiones, quejas, reclamos o sugerencias.</p>
+    </div>
+
+    <div class="panel">
+      <div id="pqrsStep1">
+        <label class="step-label">¿Qué deseas realizar?</label>
+        <div class="type-grid" id="pqrsTypeGrid">
+          <button type="button" class="type-card" data-type="Petición"><span>📝</span>Petición</button>
+          <button type="button" class="type-card" data-type="Queja"><span>⚠️</span>Queja</button>
+          <button type="button" class="type-card" data-type="Reclamo"><span>🚨</span>Reclamo</button>
+          <button type="button" class="type-card" data-type="Sugerencia"><span>💡</span>Sugerencia</button>
+        </div>
+      </div>
+
+      <form id="pqrsForm" class="hidden">
+        <p class="selected-type">Tipo de solicitud: <strong id="pqrsSelectedType"></strong> <button type="button" id="pqrsChangeType" class="link-btn">cambiar</button></p>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="pqrsNombre">Nombre</label>
+            <input type="text" id="pqrsNombre" required>
+          </div>
+          <div class="field-group">
+            <label for="pqrsContacto">Correo o teléfono</label>
+            <input type="text" id="pqrsContacto" required>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="pqrsCliente">Número de cliente</label>
+            <input type="text" id="pqrsCliente" placeholder="Opcional">
+          </div>
+          <div class="field-group">
+            <label for="pqrsFecha">Fecha</label>
+            <input type="date" id="pqrsFecha" required>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="pqrsDescripcion">Descripción</label>
+          <textarea id="pqrsDescripcion" rows="4" required placeholder="Describe tu petición, queja, reclamo o sugerencia..."></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="pqrsArchivo">Evidencia o archivo adjunto</label>
+          <input type="file" id="pqrsArchivo">
+        </div>
+
+        <button type="submit" class="btn-primary">Enviar solicitud</button>
+      </form>
+
+      <div id="pqrsConfirm" class="thanks-box hidden">
+        <h3>Solicitud enviada</h3>
+        <p>Tu número de radicado es:</p>
+        <div class="radicado-box" id="pqrsRadicado">#PQRS-000000</div>
+        <p class="muted">Guarda este número para hacer seguimiento a tu solicitud.</p>
+        <div class="confirm-actions">
+          <button type="button" class="btn-secondary" id="pqrsGoSeguimiento">Ir a seguimiento</button>
+          <button type="button" class="btn-secondary" id="pqrsNewOne">Nueva solicitud</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOPORTE TECNICO -->
+  <section id="view-soporte" class="view">
+    <div class="view-header">
+      <button class="back-btn" data-nav="home">← Volver</button>
+      <h1>🛠️ Soporte técnico</h1>
+      <p class="view-sub">¿Qué problema estás presentando?</p>
+    </div>
+
+    <div class="panel">
+      <div class="problem-list" id="problemList"></div>
+    </div>
+  </section>
+
+  <!-- SEGUIMIENTO -->
+  <section id="view-seguimiento" class="view">
+    <div class="view-header">
+      <button class="back-btn" data-nav="home">← Volver</button>
+      <h1>📋 Seguimiento de solicitudes</h1>
+      <p class="view-sub">Consulta el estado de tu caso con el número de radicado.</p>
+    </div>
+
+    <div class="panel">
+      <div class="lookup-row">
+        <input type="text" id="seguimientoInput" placeholder="Ej: PQRS-000245">
+        <button type="button" class="btn-primary" id="seguimientoBtn">Consultar</button>
+      </div>
+      <p class="hint">Prueba con el radicado de ejemplo: <button type="button" class="link-btn" id="fillExample">PQRS-000245</button></p>
+
+      <div id="seguimientoResult" class="lookup-result hidden"></div>
+      <div id="seguimientoNotFound" class="thanks-box hidden">
+        <h3>No encontramos ese radicado</h3>
+        <p class="muted">Verifica el número e inténtalo nuevamente, o contáctanos por WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENTRO DE AYUDA -->
+  <section id="view-ayuda" class="view">
+    <div class="view-header">
+      <button class="back-btn" data-nav="home">← Volver</button>
+      <h1>❓ Centro de ayuda</h1>
+      <p class="view-sub">Preguntas frecuentes y tutoriales.</p>
+    </div>
+
+    <div class="panel">
+      <input type="text" id="faqSearch" class="faq-search" placeholder="Buscar en el centro de ayuda...">
+      <div id="faqContainer"></div>
+    </div>
+  </section>
+
+  <!-- SUGERENCIAS -->
+  <section id="view-sugerencias" class="view">
+    <div class="view-header">
+      <button class="back-btn" data-nav="home">← Volver</button>
+      <h1>💡 Sugerencias y mejoras</h1>
+      <p class="view-sub">Ayúdanos a mejorar nuestra IA</p>
+    </div>
+
+    <div class="panel">
+      <form id="sugerenciaForm">
+        <div class="field-group">
+          <label for="sugerenciaTexto">Tu sugerencia</label>
+          <textarea id="sugerenciaTexto" rows="4" required placeholder="Ej: Me gustaría que la IA pudiera organizar automáticamente las compras del supermercado."></textarea>
+        </div>
+        <div class="field-group">
+          <label class="step-label">Tipo de sugerencia</label>
+          <div class="pill-radio" data-name="tipoSugerencia">
+            <button type="button" data-val="Nueva función">Nueva función</button>
+            <button type="button" data-val="Mejora de una función">Mejora de una función</button>
+            <button type="button" data-val="Experiencia de usuario">Experiencia de usuario</button>
+            <button type="button" data-val="Otro">Otro</button>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary">Enviar sugerencia</button>
+      </form>
+
+      <div id="sugerenciaThanks" class="thanks-box hidden">
+        <h3>¡Gracias por tu idea!</h3>
+        <p>Nuestro equipo analizará tu sugerencia para futuras mejoras de Alma-Activa.</p>
+      </div>
+
+      <div class="sugerencias-list-wrap">
+        <h3>Sugerencias recientes de la comunidad</h3>
+        <div id="sugerenciasList" class="sugerencias-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REFERIDOS -->
+  <section id="view-referidos" class="view">
+    <div class="view-header">
+      <button class="back-btn" data-nav="home">← Volver</button>
+      <h1>🤝 Referidos</h1>
+      <p class="view-sub">¿Te recomendaron Alma-Activa? Déjanos tus datos y te llamamos.</p>
+    </div>
+
+    <div class="panel">
+      <form id="referidoForm">
+        <div class="field-group">
+          <label for="referidoPor">¿Quién te recomendó Alma-Activa?</label>
+          <input type="text" id="referidoPor" placeholder="Nombre de quien te refirió (opcional)">
+        </div>
+        <div class="field-row">
+          <div class="field-group">
+            <label for="referidoNombre">Tu nombre</label>
+            <input type="text" id="referidoNombre" required>
+          </div>
+          <div class="field-group">
+            <label for="referidoTelefono">Número de teléfono</label>
+            <input type="tel" id="referidoTelefono" placeholder="Ej: 300 000 0000" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field-group">
+            <label for="referidoCorreo">Correo electrónico</label>
+            <input type="email" id="referidoCorreo" placeholder="Opcional">
+          </div>
+          <div class="field-group">
+            <label for="referidoFecha">Fecha en que quieres que te llamemos</label>
+            <input type="date" id="referidoFecha" required>
+          </div>
+        </div>
+        <div class="field-group">
+          <label for="referidoHora">Hora preferida</label>
+          <input type="time" id="referidoHora">
+        </div>
+        <div class="field-group">
+          <label for="referidoComentario">¿Qué te gustaría saber sobre Alma-Activa?</label>
+          <textarea id="referidoComentario" rows="3" placeholder="Cuéntanos qué te interesa (opcional)"></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Solicitar llamada</button>
+      </form>
+
+      <div id="referidoConfirm" class="thanks-box hidden">
+        <h3>¡Listo!</h3>
+        <p>Te llamaremos el <strong id="referidoConfirmFecha"></strong> para contarte todo sobre Alma-Activa.</p>
+        <div class="radicado-box" id="referidoRadicado">#REF-000000</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMIN -->
+  <section id="view-admin" class="view">
+    <div class="view-header">
+      <button class="back-btn" data-nav="home">← Volver</button>
+      <h1>📊 Panel administrativo</h1>
+      <p class="view-sub">Centro de Experiencia y Posventa — equipo de posventa</p>
+    </div>
+
+    <div class="stat-grid" id="statGrid"></div>
+
+    <div class="admin-columns">
+      <div class="admin-block">
+        <h3>PQRS por tipo</h3>
+        <div class="bar-list" id="barPqrsTipo"></div>
+      </div>
+      <div class="admin-block">
+        <h3>Problemas técnicos más frecuentes</h3>
+        <div class="bar-list" id="barProblemas"></div>
+      </div>
+      <div class="admin-block">
+        <h3>Funciones con más inconvenientes</h3>
+        <div class="bar-list" id="barFunciones"></div>
+      </div>
+      <div class="admin-block">
+        <h3>Sugerencias más repetidas</h3>
+        <div class="bar-list" id="barSugerencias"></div>
+      </div>
+      <div class="admin-block">
+        <h3>Top referidores</h3>
+        <div class="bar-list" id="barReferidores"></div>
+      </div>
+    </div>
+
+    <div class="admin-block full-width">
+      <h3>Solicitudes recientes</h3>
+      <div class="table-wrap">
+        <table class="requests-table" id="requestsTable">
+          <thead>
+            <tr><th>Radicado</th><th>Tipo</th><th>Estado</th><th>Fecha</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="admin-block full-width">
+      <h3>Referidos recientes</h3>
+      <div class="table-wrap">
+        <table class="requests-table" id="referidosTable">
+          <thead>
+            <tr><th>Radicado</th><th>Nombre</th><th>Contacto</th><th>Referido por</th><th>Llamar el</th><th>Estado</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <strong>ALMA-ACTIVA</strong>
+    <span>Centro de Experiencia y Posventa</span>
+  </div>
+  <div class="footer-contact">
+    <a href="https://wa.me/573004577821" target="_blank" rel="noopener noreferrer">WhatsApp: 300 457 7821</a>
+    <a href="tel:+6014117338">(601) 411 7338</a>
+  </div>
+</footer>
+
+<div id="toast" class="toast hidden"></div>
+
+<div class="wa-float" id="waFloat">
+  <div class="wa-menu hidden" id="waMenu">
+    <span class="wa-menu-title">Escríbenos por WhatsApp</span>
+    <a href="https://wa.me/573004577821" target="_blank" rel="noopener noreferrer">📱 Línea principal · 300 457 7821</a>
+    <a href="https://wa.me/576014117338" target="_blank" rel="noopener noreferrer">📱 Línea de soporte · (601) 411 7338</a>
+  </div>
+  <button type="button" class="wa-fab" id="waFabBtn" aria-label="Contáctanos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M16.02 2.667c-7.36 0-13.33 5.97-13.33 13.33 0 2.35.62 4.56 1.7 6.47L2.67 29.33l7.03-1.84a13.27 13.27 0 0 0 6.32 1.61h.01c7.36 0 13.33-5.97 13.33-13.33s-5.97-13.1-13.34-13.1zm0 24.27h-.01a11 11 0 0 1-5.6-1.53l-.4-.24-4.17 1.09 1.11-4.06-.26-.42a10.96 10.96 0 0 1-1.68-5.83c0-6.07 4.94-11.01 11.02-11.01 2.94 0 5.71 1.15 7.79 3.23a10.93 10.93 0 0 1 3.22 7.79c0 6.08-4.94 10.98-11.02 10.98zm6.04-8.23c-.33-.17-1.96-.97-2.27-1.08-.3-.11-.53-.17-.75.17-.22.33-.86 1.08-1.06 1.31-.2.22-.39.25-.72.08-.33-.17-1.4-.51-2.67-1.64-.99-.88-1.65-1.97-1.85-2.3-.19-.33-.02-.51.15-.68.15-.15.33-.39.5-.58.17-.2.22-.33.33-.55.11-.22.06-.42-.03-.58-.08-.17-.75-1.8-1.03-2.47-.27-.65-.55-.56-.75-.57-.19-.01-.42-.01-.64-.01-.22 0-.58.08-.89.42-.3.33-1.16 1.14-1.16 2.77 0 1.63 1.19 3.21 1.35 3.43.17.22 2.34 3.57 5.66 5.01.79.34 1.41.55 1.89.7.79.25 1.51.22 2.08.13.63-.1 1.96-.8 2.24-1.58.28-.77.28-1.44.19-1.58-.08-.14-.3-.22-.63-.39z"/>
+    </svg>
+  </button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
